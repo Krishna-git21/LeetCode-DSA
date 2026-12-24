@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Math`, `Dynamic Programming`, `Recursion`, `Memoization` |
 | **Language** | python3 |
-| **Runtime** | 47 ms |
-| **Memory** | 18.9 MB |
-| **Synced** | 2026-12-24T05:03:03.783Z |
+| **Runtime** | 0 ms |
+| **Memory** | 8 MB |
+| **Synced** | 2026-12-24T05:21:12.955Z |
 
 ## Links
 
