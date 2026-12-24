@@ -4,10 +4,10 @@
 |--------|-------|
 | **Difficulty** | Easy |
 | **Tags** | `Math`, `Dynamic Programming`, `Recursion`, `Memoization` |
-| **Language** | python3 |
+| **Language** | cpp |
 | **Runtime** | 0 ms |
-| **Memory** | 8 MB |
-| **Synced** | 2026-12-24T05:21:12.955Z |
+| **Memory** | 8.2 MB |
+| **Synced** | 2026-12-24T05:23:02.754Z |
 
 ## Links
 
